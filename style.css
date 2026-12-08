@@ -108,3 +108,48 @@ div.flex-links p {
 #main {
   background: linear-gradient(360deg, rgba(157,238,221,1) 0%, rgba(87,214,205,1) 24%, rgba(10,71,67,1) 100%);
 }
+
+/* Store buttons in the hero */
+.store-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 220px;
+  height: 72px;
+  padding: 14px 18px;
+  background-color: #fff;
+  border: 3px solid #032d26;
+  border-radius: 16px;
+  box-shadow: 4px 4px 0 #032d26;
+  transition: transform 0.1s ease-in-out, box-shadow 0.1s ease-in-out,
+    background-color 0.2s ease-in-out;
+}
+
+.store-button img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.store-button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #032d26;
+  background-color: #f3f3f3;
+}
+
+.store-button:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 #032d26;
+}
+
+.store-button--switch {
+  border-color: #e60012;
+}
+
+.store-button--switch:hover {
+  background-color: #fff3f3;
+}
+
+.store-button--steam:hover {
+  background-color: #e8f4fb;
+}

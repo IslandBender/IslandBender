@@ -155,36 +155,29 @@
       <div class="relative w-screen h-screen text-black text-center z-10">
         <div
           id="top-button"
-          class="absolute w-screen flex flex-col sm:flex-row items-center justify-center gap-4 top-[460px] sm:top-[500px] z-10"
+          class="absolute w-screen flex flex-col sm:flex-row items-center justify-center gap-5 top-[470px] sm:top-[510px] z-10"
           style="opacity: 1"
         >
           <a
-            href="https://store.steampowered.com/app/2224760/Island_Bender/?utm_source=website"
-            target="_blank"
-            class="w-[calc(1000px_/_4)] h-[calc(381px_/_4)] rounded-lg bg-white px-4 py-1"
-          >
-            <picture>
-              <source
-                type="image/webp"
-                srcset="
-                  /assets/images/buy-island-bender-on-steam.webp"
-              />
-              <img
-                loading="lazy"
-                src="/assets/images/buy-island-bender-on-steam.webp"
-                alt="buy island bender on steam"
-              />
-            </picture>
-          </a>
-          <a
             href="https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Island-Bender-3262078.html"
             target="_blank"
-            class="w-[calc(1000px_/_4)] h-[calc(381px_/_4)] rounded-lg bg-[#e60012] px-4 py-1"
+            class="store-button store-button--switch"
+            aria-label="Buy Island Bender on Nintendo Switch"
           >
             <img
-              loading="lazy"
-              src="/assets/images/buy-island-bender-on-nintendo-switch.svg"
-              alt="buy island bender on nintendo switch"
+              src="/assets/images/logo-nintendo-switch.svg"
+              alt="Nintendo Switch"
+            />
+          </a>
+          <a
+            href="https://store.steampowered.com/app/2224760/Island_Bender/?utm_source=website"
+            target="_blank"
+            class="store-button store-button--steam"
+            aria-label="Buy Island Bender on Steam"
+          >
+            <img
+              src="/assets/images/logo-steam.png"
+              alt="Steam"
             />
           </a>
         </div>
