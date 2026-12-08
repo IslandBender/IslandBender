@@ -57,7 +57,7 @@ const prevImage = () => {
 
 const render = () => {
   const y = window.scrollY;
-  parallax.style = `--length: ${parallaxContainer.length}; --scroll: ${-y}px;`;
+  parallax.style = `--length: ${parallax.dataset.length || parallaxContainer.length}; --scroll: ${-y}px;`;
   topButton.style.opacity = 1 - Math.max(0, y / 200);
 };
 

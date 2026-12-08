@@ -105,6 +105,26 @@ div.flex-links p {
   background: rgb(45, 10, 13);
 }
 
+#parallax-front {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 712px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#parallax-front img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2400px;
+  max-width: none;
+  transform: translate(-50%, 0);
+}
+
 #main {
   background: linear-gradient(360deg, rgba(157,238,221,1) 0%, rgba(87,214,205,1) 24%, rgba(10,71,67,1) 100%);
 }

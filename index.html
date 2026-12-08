@@ -54,7 +54,7 @@
 
 <body style="zoom: 1">
     <div>
-      <div id="parallax-container" style="--length: 8;--scroll: 0px" class="z-0">
+      <div id="parallax-container" data-length="8" style="--length: 8;--scroll: 0px" class="z-0">
         <picture>
           <source type="image/webp" srcset="/assets/parallax/1.webp" />
           <img
@@ -139,6 +139,9 @@
             class="translate-y-[calc(calc(var(--scroll)_*_7)_/_var(--length))]"
           />
         </picture>
+      </div>
+      <!-- Closest layer scrolls with the page so it never lags behind -->
+      <div id="parallax-front">
         <picture>
           <source type="image/webp" srcset="/assets/parallax/8.webp" />
           <img
@@ -148,7 +151,6 @@
             alt="parallax layer 8"
             width="2400"
             height="711.77"
-            class="translate-y-[calc(calc(var(--scroll)_*_8)_/_var(--length))]"
           />
         </picture>
       </div>
