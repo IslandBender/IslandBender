@@ -14,8 +14,8 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
 		<meta http-equiv="X-UA-Compatible" content="ie=edge">
-                <title>Island Bender | OUT now on Steam</title>
-		<meta name="description" content="OUT NOW on Steam. Island Bender is a physics-based couch-fighting game with up to 6 players. Throw rocks at each other and collect power-ups." />
+                <title>Island Bender | OUT now on Steam and Nintendo Switch</title>
+		<meta name="description" content="OUT NOW on Steam and Nintendo Switch. Island Bender is a physics-based couch-fighting game with up to 6 players. Throw rocks at each other and collect power-ups." />
 	   <link rel="canonical" href="https://islandbender.com/" />
 	   <link rel="icon" type="image/x-icon" href="https://img.itch.zone/aW1nLzgzNTUwMjUucG5n/32x32%23/G8aY8s.png">
 	   <meta property="og:title" content="Island Bender"/>
@@ -54,7 +54,7 @@
 
 <body style="zoom: 1">
     <div>
-      <div id="parallax-container" style="--length: 8;--scroll: 0px" class="z-0">
+      <div id="parallax-container" data-length="8" style="--length: 8;--scroll: 0px" class="z-0">
         <picture>
           <source type="image/webp" srcset="/assets/parallax/1.webp" />
           <img
@@ -139,6 +139,9 @@
             class="translate-y-[calc(calc(var(--scroll)_*_7)_/_var(--length))]"
           />
         </picture>
+      </div>
+      <!-- Closest layer scrolls with the page so it never lags behind -->
+      <div id="parallax-front">
         <picture>
           <source type="image/webp" srcset="/assets/parallax/8.webp" />
           <img
@@ -148,33 +151,36 @@
             alt="parallax layer 8"
             width="2400"
             height="711.77"
-            class="translate-y-[calc(calc(var(--scroll)_*_8)_/_var(--length))]"
           />
         </picture>
       </div>
       <div class="relative w-screen h-screen text-black text-center z-10">
         <div
           id="top-button"
-          class="absolute w-screen flex items-center justify-center top-[500px] z-10"
+          class="absolute w-screen flex flex-col sm:flex-row items-center justify-center gap-5 top-[470px] sm:top-[510px] z-10"
           style="opacity: 1"
         >
           <a
+            href="https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Island-Bender-3262078.html"
+            target="_blank"
+            class="store-button store-button--switch"
+            aria-label="Buy Island Bender on Nintendo Switch"
+          >
+            <img
+              src="/assets/images/logo-nintendo-switch.png"
+              alt="Nintendo Switch"
+            />
+          </a>
+          <a
             href="https://store.steampowered.com/app/2224760/Island_Bender/?utm_source=website"
             target="_blank"
-            class="w-[calc(1000px_/_4)] h-[calc(381px_/_4)] rounded-lg bg-white px-4 py-1"
+            class="store-button store-button--steam"
+            aria-label="Buy Island Bender on Steam"
           >
-            <picture>
-              <source
-                type="image/webp"
-                srcset="
-                  /assets/images/buy-island-bender-on-steam.webp"
-              />
-              <img
-                loading="lazy"
-                src="/assets/images/buy-island-bender-on-steam.webp"
-                alt="buy island bender on steam"
-              />
-            </picture>
+            <img
+              src="/assets/images/logo-steam.png"
+              alt="Steam"
+            />
           </a>
         </div>
         <div
@@ -553,6 +559,11 @@
   <div class="px-6 text-black md:rounded-md text-center">
     <div id="cards" class="slider scrolling-wrapper flex flex-nowrap md:gap-3 h-48 px-4 md:px-0">
       <div class="slide-item">
+                  <div class="bg-center bg-[linear-gradient(transparent_70%,rgba(0,0,0,0.5)_30%),url('https://cdn.akamai.steamstatic.com/steam/apps/2224760/header.jpg?t=1680304639')] flex items-end w-[350px] h-full px-10 py-2 rounded drop-shadow-md bg-cover">
+                    <p class="text-center text-[14px] text-white"><a href="https://www.nintendo.com/de-de/Spiele/Nintendo-Switch-Download-Software/Island-Bender-3262078.html" target="_blank">Nintendo Switch Release, December 2026</a></p>
+                  </div>
+                </div>
+                <div class="slide-item">
                   <div class="bg-center bg-[linear-gradient(transparent_70%,rgba(0,0,0,0.5)_30%),url('/press-media/Indiecup-Island-Bender-2023.png')] flex items-end w-[350px] h-full px-10 py-2 rounded drop-shadow-md bg-cover">
                     <p class="text-center text-[14px] text-white"><a href="https://indiecup.net/germany/participants/island-bender/" target="_blank">Indie Cup, July 2023</a></p>
                   </div>
@@ -811,11 +822,6 @@
                     target="_blank"
                     ><i class="fa-brands fa-discord hover:text-[#5865F2]"></i
                   ></a>
-                  <a
-                    href="https://store.steampowered.com/app/2224760/Island_Bender/?utm_source=website"
-                    target="_blank"
-                    ><i class="fa-brands fa-steam hover:text-[#66c0f4]"></i
-                  ></a>
                 </div>
 
                 <div
@@ -854,7 +860,7 @@
                   >
                 </div>
                 <p class="mt-16 md:mt-8 text-center">
-                  ©2023 Island Bender Games
+                  ©2026 Island Bender Games
                 </p>
               </div>
             </footer>
