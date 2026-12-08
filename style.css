@@ -114,9 +114,9 @@ div.flex-links p {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 220px;
-  height: 72px;
-  padding: 14px 18px;
+  width: 200px;
+  height: 68px;
+  padding: 13px 15px;
   background-color: #fff;
   border: 3px solid #032d26;
   border-radius: 16px;
